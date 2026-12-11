@@ -1,5 +1,5 @@
 ---
-title: "ISEN 660: Risk Engineering"
+title: "ISEN 660: Quantitative Risk Analysis"
 layout: course
 permalink: /courses/isen-660/
 ---
@@ -8,3 +8,6 @@ Fundamental concepts, techniques, and applications of risk assessment and risk m
 
 <h2>Instructor</h2>
 <a href = "https://engineering.tamu.edu/industrial/profiles/currie-gregg-nancy.html" target="_blank" rel="noopener noreferrer">Prof. Nancy J. Currie-Gregg</a>
+
+<h2>Grader</h2>
+Yuhao Zhong (me)

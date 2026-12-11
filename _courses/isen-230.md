@@ -8,3 +8,6 @@ Structured programming concepts for implementing mathematical and statistical mo
 
 <h2>Instructor</h2>
 <a href = "https://engineering.tamu.edu/industrial/profiles/cvaldezflores.html" target="_blank" rel="noopener noreferrer">Prof. Ciriaco Valdez-Flores</a>
+
+<h2>Teaching Assistant</h2>
+Yuhao Zhong (me)

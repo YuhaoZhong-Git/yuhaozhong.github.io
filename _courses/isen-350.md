@@ -10,3 +10,6 @@ permalink: /courses/isen-350/
 <a href = "https://engineering.tamu.edu/industrial/profiles/gkbennett.html" target="_blank" rel="noopener noreferrer">Dr. G. Kemble Bennett</a> 
 
 <a href = "https://engineering.tamu.edu/industrial/profiles/jeong-jihoon.html" target="_blank" rel="noopener noreferrer">Dr. Jihoon Jeong</a>
+
+<h2>Teaching Assistant</h2>
+Yuhao Zhong (me)

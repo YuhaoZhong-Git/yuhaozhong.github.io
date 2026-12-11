@@ -8,3 +8,6 @@ Selected topics in probability and data analysis for quality in engineering prob
 
 <h2>Instructor</h2>
 <a href = "https://engineering.tamu.edu/industrial/profiles/bukkapatnam-satish.html" target="_blank" rel="noopener noreferrer">Prof. Satish T.S. Bukkapatnam</a>
+
+<h2>Teaching Assistant</h2>
+Yuhao Zhong (me)
